@@ -66,7 +66,7 @@ This app automatically tracks the user’s current location and displays **real-
 
 ## 👨‍💻 About Developer
 
-**👋 Developed by:** *Rimon Islam*  
+**👋 Developed by:** *Tasfia Sumaiya*  
 💼 *Flutter Developer | Passionate about Smart UI Design & App Development*  
 📍 *Dhaka, Bangladesh*
 
